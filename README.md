@@ -139,7 +139,7 @@ SQLite Database
 # Запуск проекта
 
 ```bash
-git clone https://github.com/USERNAME/LabManagementAPI.git
+git clone https://github.com/nik-koval/LabManagementAPI.git
 
 cd LabManagementAPI
 
